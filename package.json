@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/datacloud-ts-ulid-monotonic",
+  "version": "1.0.0",
+  "description": "Monotonic Crockford Base32 ULID generator incrementing randomness within same millisecond.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
